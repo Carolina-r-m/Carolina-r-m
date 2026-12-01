@@ -117,11 +117,9 @@ Plataforma web de gamificación turística basada en geocaching y geolocalizaci�
 
 ### 📈 Mi actividad en GitHub
 
-[![Actividad de Carolina en GitHub](https://ghchart.rshah.org/409ba5/Carolina-r-m)](https://github.com/Carolina-r-m)
+[![Actividad de Carolina en GitHub](https://ghchart.rshah.org/409ba5/carolinardmuriel)](https://github.com/carolinardmuriel)
 
-[Ver mi cuenta de estudios en GitHub](https://github.com/Carolina-r-m)
-
-
+[Ver mi cuenta de estudios en GitHub](https://github.com/carolinarmuriel)
 
 
 <h2 align="center">🤝 Contacta conmigo</h2>
