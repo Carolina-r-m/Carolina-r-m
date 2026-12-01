@@ -94,33 +94,37 @@ Plataforma web de gamificación turística basada en geocaching y geolocalizaci�
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
   <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white">
 </span>
-
 <h2>📊 Mis estadísticas</h2>
 
 <p align="center">
   <i>Cuenta personal</i>
   <br>
-  <a href="https://github.com/carolinarmuriel">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=carolinarmuriel&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=carolinarmuriel&layout=compact&langs_count=5&theme=algolia&hide=python,c,cplusplus,r,typescript,react,nodejs" alt="Lenguajes más utilizados">
+  <a href="https://github.com/Carolina-r-m">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Carolina-r-m&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Carolina-r-m&layout=compact&langs_count=5&theme=algolia&hide=python,c,cplusplus,r,typescript,react,nodejs" alt="Lenguajes más utilizados">
   </a>
 </p>
 
 <p align="center">
   <i>Cuenta de prácticas / estudios</i>
   <br>
-  <a href="https://github.com/Carolina-r-m">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Carolina-r-m&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="Estadísticas de la cuenta de estudios">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Carolina-r-m&layout=compact&langs_count=5&theme=algolia&hide=python,c,cplusplus,r,typescript,react,nodejs" alt="Lenguajes de la cuenta de estudios">
+  <a href="https://github.com/carolinarmuriel">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=carolinarmuriel&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="Estadísticas de la cuenta de estudios">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carolinarmuriel&layout=compact&langs_count=5&theme=algolia&hide=python,c,cplusplus,r,typescript,react,nodejs" alt="Lenguajes de la cuenta de estudios">
   </a>
 </p>
 
-### 📈 Mi actividad en GitHub
+<h2>📈 Mi actividad en GitHub</h2>
 
-[![Actividad de Carolina en GitHub](https://ghchart.rshah.org/409ba5/carolinardmuriel)](https://github.com/carolinardmuriel)
+<p align="center">
+  <a href="https://github.com/Carolina-r-m">
+    <img src="https://ghchart.rshah.org/409ba5/Carolina-r-m" alt="Actividad de Carolina en GitHub">
+  </a>
+</p>
 
-[Ver mi cuenta de estudios en GitHub](https://github.com/carolinarmuriel)
-
+<p align="center">
+  <a href="https://github.com/carolinarmuriel">Ver mi cuenta de estudios en GitHub</a>
+</p>
 
 <h2 align="center">🤝 Contacta conmigo</h2>
 
